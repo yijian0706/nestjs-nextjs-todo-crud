@@ -1,4 +1,4 @@
-# Full-Stack Todo List Assignment
+# Todo List 
 
 ## Project Overview
 A simple To-do List application built with a NestJS GraphQL backend and a Next.js frontend. 
